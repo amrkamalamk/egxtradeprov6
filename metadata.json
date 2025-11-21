@@ -1,0 +1,5 @@
+{
+  "name": "EGX Tr@dePro",
+  "description": "AI-powered day trading assistant for the Egyptian Exchange (EGX30). Analyze charts via screenshots, check specific tickers, or scan the market for real-time buy/sell signals using Google Gemini.",
+  "requestFramePermissions": []
+}

@@ -1,0 +1,21 @@
+{
+  "name": "EGX30 Pro Trader AI",
+  "short_name": "EGX30 Pro",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://placehold.co/192x192/1e293b/3b82f6?text=EGX",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://placehold.co/512x512/1e293b/3b82f6?text=EGX",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}
